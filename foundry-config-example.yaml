@@ -1,0 +1,2 @@
+# ABSOLUTE path to the server directory where the executable lives.
+installPath: "/path/to/foundry"

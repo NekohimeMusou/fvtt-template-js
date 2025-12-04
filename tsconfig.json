@@ -1,0 +1,39 @@
+{
+  "$schema": "https://www.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "module": "esnext",
+    "target": "esnext",
+    "moduleResolution": "bundler",
+    "paths": {
+      "@client/*": ["./foundry/client/*"],
+      "@common/*": ["./foundry/common/*"]
+    },
+    "strict": true,
+    "allowJs": true,
+    // If type checking turns out to be onerous, disable this and use @ts-check comments at the top of individual files
+    "checkJs": true,
+    "noEmit": true,
+    "verbatimModuleSyntax": true,
+    "forceConsistentCasingInFileNames": true,
+    // Makes it so that the type of `x[0]` is `T | undefined` instead of `T`.
+    "noUncheckedIndexedAccess": true,
+    "noUncheckedSideEffectImports": true,
+    // If true, `catch` variables will be unknown instead of assumed to be Error types
+    // Since it's possible to do `throw 1` and other stupid tricks
+    // "useUnknownInCatchVariables": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitOverride": true,
+    "skipLibCheck": false
+  },
+  "exclude": ["node_modules", "**/node_modules/*"],
+  "include": [
+    "eslint.config.mjs",
+    "module/**/*",
+    "foundry/client/client.mjs",
+    "foundry/client/global.d.mts",
+    "foundry/common/primitives/global.d.mts"
+  ],
+  "typeAcquisition": {
+    "include": ["jquery"]
+  }
+}

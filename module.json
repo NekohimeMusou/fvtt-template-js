@@ -1,0 +1,29 @@
+{
+  "id": "nekohime",
+  "title": "NEKOHIME'S BEST FOUNDRY MODULE EVER BY NEKOHIME",
+  "description": "don't forget to credit yourself dude",
+  "version": "4.2.0",
+  "compatibility": {
+    "verified": 13
+  },
+
+  "url": "https://github.com/NekohimeMusou/fvtt-template-js",
+
+  "authors": [
+    {
+      "name": "Nekohime Musou",
+      "url": "https://github.com/NekohimeMusou",
+      "discord": "nekohime.musou"
+    }
+  ],
+
+  "esmodules": ["module/nekohime.mjs"],
+  "styles": ["styles/nekohime.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ]
+}
